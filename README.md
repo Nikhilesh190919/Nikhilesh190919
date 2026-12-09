@@ -83,27 +83,28 @@ Helps data lake engineers maintain Apache Iceberg tables by ranking compaction s
 ### v4.0 · Bank of America
 *May 2025 – Present*
 
-- **Architected** AWS SageMaker deployment pipeline with Docker, Kubernetes, and CI/CD for secure model serving in regulated banking workflows
-- **Automated** Airflow and Spark ETL pipelines with SQL validations for data quality gates
-- **Integrated** LangChain RAG with vector search and ChromaDB for retrieval-augmented generation
-- **Standardized** API design and microservice integrations across model endpoints
-- **Validated** monitoring and alerting through AIOps practices to improve drift detection and incident triage
+- Designed RAG pipelines for internal banking knowledge, covering document ingestion, chunking, embeddings, vector indexing, metadata-aware retrieval, and reranking, making answers more relevant and better grounded in sources
+- Developed LangChain and LangGraph agents with stateful orchestration, tool calling, structured outputs, and internal API integrations that automate multi-step business processes and information retrieval
+- Created an LLM evaluation suite for retrieval relevance, answer correctness, faithfulness, hallucination rate, and latency, and used it to tune prompts, context, caching, and model choice for cost and quality
+  - Built inference microservices with Python, FastAPI, AWS SageMaker, Docker, and Kubernetes, with asynchronous request handling, workload isolation, and automated CI/CD deployment
+  - Wrote Airflow, PySpark, and SQL pipelines with automated data validation, and set up model monitoring, drift detection, structured logging, PII handling, and alerting for regulated banking
 
 ### v3.0 · Optum
 *July 2022 – August 2024*
 
-- **Orchestrated** NLP pipelines with BERT and deep learning models for clinical text understanding and decision support
-- **Configured** Azure ML environments for GPU training and inference at scale
-- **Developed** prediction services with FastAPI and Flask for real-time model serving
-- **Analyzed** A/B testing results for model variants and established data quality gates within Airflow workflows
+- Built BERT-based NLP models with Hugging Face and PyTorch for clinical text classification and information extraction
+- Fine-tuned pretrained language models on healthcare data, covering tokenization, hyperparameter tuning, and evaluation
+- Wrote Spark, Airflow, and SQL pipelines that turn structured and unstructured healthcare data into reproducible training datasets, with experiment tracking, model versioning, and automated training in Azure ML and MLflow
+- Deployed low-latency inference services with FastAPI, Flask, Docker, and Azure ML, and sped up GPU training and inference with mixed precision, batch-size tuning, and faster data loading
+- Monitored production models for precision, recall, F1, data quality, and prediction drift, and ran A/B tests against baselines to decide which model variants to deploy
 
 ### v2.0 · Deloitte
 *September 2021 – June 2022*
 
-- **Refined** GenAI prototypes on AWS Bedrock and ChatGPT API for enterprise use cases
-- **Hardened** CI/CD build pipelines with ArgoCD and Docker, including air-gapped registry support
-- **Tuned** distributed training on AMD GPUs with CUDA for large-scale model optimization
-- **Governed** AI security and acceptable-use policies for AI agents and LLM applications
+- Built predictive analytics and classification models with Python, Scikit-learn, TensorFlow, and PyTorch, from preprocessing and feature engineering through validation
+- Designed NLP pipelines using pretrained transformers and classical ML to classify documents and extract information
+- Ran reproducible Spark, SQL, and Python training workflows with GPU acceleration and hyperparameter tuning
+- Packaged models as containerized REST services and automated their validation and deployment with Docker, Kubernetes, ArgoCD, and CI/CD
 
 ### v1.0 · Education
 Master's in Artificial Intelligence with Data Analytics, Indiana Wesleyan University · Bachelor's in Electrical and Electronics Engineering, R.M.K College of Engineering and Technology
