@@ -86,8 +86,8 @@ Helps data lake engineers maintain Apache Iceberg tables by ranking compaction s
 - Designed RAG pipelines for internal banking knowledge, covering document ingestion, chunking, embeddings, vector indexing, metadata-aware retrieval, and reranking, making answers more relevant and better grounded in sources
 - Developed LangChain and LangGraph agents with stateful orchestration, tool calling, structured outputs, and internal API integrations that automate multi-step business processes and information retrieval
 - Created an LLM evaluation suite for retrieval relevance, answer correctness, faithfulness, hallucination rate, and latency, and used it to tune prompts, context, caching, and model choice for cost and quality
-  - Built inference microservices with Python, FastAPI, AWS SageMaker, Docker, and Kubernetes, with asynchronous request handling, workload isolation, and automated CI/CD deployment
-  - Wrote Airflow, PySpark, and SQL pipelines with automated data validation, and set up model monitoring, drift detection, structured logging, PII handling, and alerting for regulated banking
+- Built inference microservices with Python, FastAPI, AWS SageMaker, Docker, and Kubernetes, with asynchronous request handling, workload isolation, and automated CI/CD deployment
+- Wrote Airflow, PySpark, and SQL pipelines with automated data validation, and set up model monitoring, drift detection, structured logging, PII handling, and alerting for regulated banking
 
 ### v3.0 · Optum
 *July 2022 – August 2024*
