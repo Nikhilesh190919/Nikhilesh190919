@@ -3,21 +3,20 @@
   <img src="./assets/source-light.svg" alt="Nikhilesh Reddy: AI Engineer" width="100%" />
 </picture>
 
-I design end-to-end AI/ML solutions that align with business goals and governance requirements. With **5+ years** building scalable feature and training pipelines, I've shipped MLOps automation across AWS, Azure, and Kubernetes environments. I focus on hardening GenAI applications with retrieval-augmented generation, vector search, and production-grade monitoring—turning prototypes into systems that teams trust.
-
+I design end-to-end AI/ML solutions that align with business goals and governance requirements. With **4+ years** building scalable feature and training pipelines, I've shipped MLOps automation across AWS, Azure, and Kubernetes environments. I focus on hardening GenAI applications with retrieval-augmented generation, vector search, and production-grade monitoring—turning prototypes into systems that teams trust.
 ```ts
 const nikhilesh: Engineer = {
   name: "Nikhilesh Reddy",
   role: "AI Engineer",
   company: "Bank of America",
-  yearsShipping: 6,
+  yearsShipping: 4,
   languages: ["Python", "R", "Scala", "SQL", "Bash", "Jinja"],
   stack: ["LangChain", "LangGraph", "PyTorch", "TensorFlow", "Scikit-learn", "XGBoost", "Prophet", "LSTM"],
   focus: "Architecting secure model serving and RAG pipelines for regulated workflows.",
   career: [
     { at: "Bank of America", role: "AI Engineer", when: "May 2025 – Present" },
     { at: "Optum", role: "Machine Learning Engineer", when: "Jul 2022 – Aug 2024" },
-    { at: "Deloitte", role: "AI Engineer", when: "Mar 2020 – Jun 2022" },
+    { at: "Deloitte", role: "AI Engineer", when: "Sep 2021 – Jun 2022" },
   ],
   education: "Master's in Artificial Intelligence with Data Analytics, Indiana Wesleyan University",
 };
@@ -99,7 +98,7 @@ Helps data lake engineers maintain Apache Iceberg tables by ranking compaction s
 - **Analyzed** A/B testing results for model variants and established data quality gates within Airflow workflows
 
 ### v2.0 · Deloitte
-*March 2020 – June 2022*
+*September 2021 – June 2022*
 
 - **Refined** GenAI prototypes on AWS Bedrock and ChatGPT API for enterprise use cases
 - **Hardened** CI/CD build pipelines with ArgoCD and Docker, including air-gapped registry support
